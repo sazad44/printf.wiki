@@ -9,6 +9,8 @@ This Wiki is for collaborators to use to get up to speed with using the function
 
 #### 1. Buffer
 
-1.1 - [Buffer Functions](./buffer_fuctions)
+1.1 - [Overview](./Buffer)
 
-1.2 - [Usage](./buffer_usage)
+1.2 - [Buffer Functions](./buffer_fuctions)
+
+1.3 - [Usage](./buffer_usage)
